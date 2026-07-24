@@ -1,0 +1,60 @@
+GESTOR DE COPIAS DE IMPRESORAS
+==============================
+
+OBJETIVO
+--------
+Este programa guarda las impresoras instaladas antes de reinstalar Windows y
+permite intentar restaurarlas despues desde la misma aplicacion.
+
+COMO CREAR LA COPIA ANTES DE FORMATEAR
+--------------------------------------
+1. Copie esta carpeta completa al ordenador que va a formatear.
+2. Haga doble clic en EJECUTAR_PROGRAMA.cmd.
+3. Acepte la ventana de permisos de administrador.
+4. Pulse CREAR COPIA AHORA.
+5. Espere hasta que aparezca el mensaje de copia terminada.
+6. Entre en la carpeta Copias y compruebe que existe una carpeta nueva con:
+   - Manifiesto.json
+   - Registro_Copia.txt
+   - Impresoras.printerExport, cuando PrintBRM este disponible
+   - La carpeta Inventario
+   - La carpeta Controladores, si dejo activada esa opcion
+7. Copie TODA la carpeta Gestor_Copia_Impresoras a un disco USB externo.
+
+COMO RESTAURAR DESPUES DE INSTALAR WINDOWS 11
+---------------------------------------------
+1. Copie desde el USB la carpeta completa Gestor_Copia_Impresoras al ordenador.
+2. Haga doble clic en EJECUTAR_PROGRAMA.cmd.
+3. Seleccione la copia de la lista.
+4. Pulse Restaurar seleccionada.
+5. Cuando termine, reinicie Windows.
+6. Conecte de nuevo las impresoras USB.
+7. Imprima una pagina de prueba en cada impresora.
+
+QUE GUARDA
+----------
+- Colas e impresoras instaladas.
+- Puertos TCP/IP y otros puertos administrados por Windows.
+- Controladores incluidos en la migracion de Windows.
+- Inventario adicional de impresoras, puertos y controladores.
+- Configuracion principal: papel, color, doble cara, intercalado y N paginas.
+- Impresora predeterminada.
+- Opcionalmente, todos los paquetes de controladores de terceros del equipo.
+
+LIMITACIONES IMPORTANTES
+------------------------
+- Algunas impresoras USB no aparecen completamente hasta volver a conectar el cable.
+- Aplicaciones propias del fabricante, escaner, fax, libreta de direcciones, PIN,
+  credenciales o complementos pueden necesitar instalarse de nuevo manualmente.
+- Algunas preferencias muy especificas del fabricante pueden no migrarse.
+- Los controladores antiguos pueden no ser compatibles con Windows 11. En ese caso,
+  descargue el controlador actualizado desde la web oficial del fabricante.
+- La utilidad no borra impresoras existentes durante la restauracion.
+- El programa no importa copias del Registro de Windows, para evitar dañar la
+  instalacion nueva.
+
+RECOMENDACION
+-------------
+No formatee hasta comprobar que la carpeta de copia contiene Manifiesto.json,
+el inventario y, preferentemente, Impresoras.printerExport con un tamano mayor que 0.
+Conserve tambien los instaladores originales de las impresoras si dispone de ellos.
